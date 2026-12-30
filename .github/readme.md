@@ -47,6 +47,23 @@ It never actually follows, reposts, likes, or posts; it stops at the email, veri
 
 ---
 
+## Ask an AI to install it
+
+Send this to your AI assistant (an agent with local terminal / browser access works best):
+
+> Download and install this GitHub project on my computer: https://github.com/yudrizzle/x-gate-skipper  
+> First read `AGENTS.md` and the README in the repo and follow them. Tell me whenever you need me to click or confirm something in the browser. Do not change system policies or force-install anything.
+
+The repo root's [AGENTS.md](../AGENTS.md) is the AI-facing playbook. It covers:
+
+- Download/installation commands for Windows and macOS (including a ZIP fallback when `git` is unavailable)
+- The final three clicks that must be done by the user in the browser
+- How the gate automation works and what the key functions in `content.js` do
+- How to judge whether a new gate page can be supported, and which functions/selectors/labels to adapt
+- Which cases must stop and be reported as unsupported
+
+> Chat-only AIs will give you commands and steps to run. Agents with terminal / Computer Use access can clone/download, copy the extension, and open the browser extensions page, but “Developer mode → Load unpacked → select the folder” must still be confirmed by you in the browser (browser security restriction).
+
 ## Installation (Chrome / Edge 111+)
 
 ### One-click installer helper (Windows / macOS)

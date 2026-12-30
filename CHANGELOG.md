@@ -1,5 +1,10 @@
 # Changelog
 
+## AI deployment guide — 2026-12-31
+
+- Add `AGENTS.md`: AI-facing install/deploy guide for Windows & macOS, explanation of the gate automation approach, functions/selectors in `content.js`, workflow for adapting to new gate pages, troubleshooting and hard limits
+- README (English and 简体中文) now includes a copy-paste prompt to ask an AI assistant to install the project, linking to `AGENTS.md`
+
 ## Installer helper — 2026-12-31
 
 - Add `Install-Windows.bat` / `Install-Windows.ps1`: copies the extension to `%LOCALAPPDATA%\XGateSkipper\extension`, copies the path to clipboard, opens the default Chrome/Edge extensions page
