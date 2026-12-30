@@ -11,6 +11,26 @@
 
 > **一句话**：打开“贴帖子链接 → 关注博主 → 我已关注”才能继续的前端门禁页，右下角出现「⚡ 绕过验证」，点一下（或自动）完成这两步；到邮箱/验证码/下一步就停手。
 
+<p align="center">
+  <b>Skip the “paste a tweet link + follow the author” gate on X task-wall pages — straight to the email / next step.</b><br/>
+  Chrome / Edge extension · Manifest V3 · client-side DOM automation · zero network requests · no CAPTCHA/OTP bypass
+</p>
+
+## English
+
+**X Gate Skipper** is a Chrome/Edge extension that automatically skips the common “paste a tweet link + follow the author” gate on X task-wall pages. It only drives the page's own UI: fills in the requested link, triggers the follow click without opening X, waits the required time, and clicks “I've followed / Continue / Enter”. It stops at the email/OTP step.
+
+- **Not** a reverse proxy, VPN, API relay, or packet-rewriting tool.
+- **Does not** bypass real X OAuth/API checks, CAPTCHAs, SMS/email OTP, or server-side verification of likes/reposts/posts.
+- No network requests, no telemetry, no remote code — all it does is DOM automation in your browser.
+- Supports common client-side gates in Chinese and English; tested on three different templates. New sites may need a small adapter tweak.
+
+**Install**: open `chrome://extensions` (or `edge://extensions`), enable Developer mode, click “Load unpacked”, and select this folder. Or drag the bookmarklet from `bookmarklet.html` to your bookmarks bar.
+
+See the Chinese sections below for full details, limitations and disclaimer. MIT License.
+
+---
+
 ## 它是什么 / 不是什么
 
 **是**：一个浏览器端通用状态机脚本 + Chrome/Edge 扩展。它观察页面上当前可见的输入框、帖子链接、验证/继续按钮、“去关注”入口和“我已关注/允许准入”按钮，按页面自己的流程自动操作。
