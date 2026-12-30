@@ -1,5 +1,12 @@
 # Changelog
 
+## Installer helper — 2026-12-31
+
+- Add `Install-Windows.bat` / `Install-Windows.ps1`: copies the extension to `%LOCALAPPDATA%\XGateSkipper\extension`, copies the path to clipboard, opens the default Chrome/Edge extensions page
+- Add `Install-Mac.command` for macOS: copies to `~/Library/Application Support/XGateSkipper/extension`, uses `pbcopy`, opens Chrome/Edge extensions page
+- Add `.gitattributes` for cross-platform line endings and executable `.command` mode
+- Docs: explain the 3 browser-side clicks that cannot be automated (browser security forbids silent unpacked-extension installation)
+
 ## 2.1.1 — 2026-12-31
 
 - 页面不提供现成帖子链接时，从 `@handle` / 输入框占位符识别账号并生成符合页面规则的链接（允许主页链接时填主页，其余生成 `/status/<snowflake>` 形态）

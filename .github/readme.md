@@ -49,6 +49,27 @@ It never actually follows, reposts, likes, or posts; it stops at the email, veri
 
 ## Installation (Chrome / Edge 111+)
 
+### One-click installer helper (Windows / macOS)
+
+Browsers do **not** allow a script to silently install an unpacked extension, so a true “double-click and it is fully installed” flow is impossible. This project ships an installer helper that automates everything it can:
+
+1. Download the repository ZIP and extract it to a normal folder.
+2. On Windows, double-click **`Install-Windows.bat`**. On macOS, double-click **`Install-Mac.command`**.
+   - On macOS, if Gatekeeper warns about an unidentified developer, right-click the file → Open. If it is not executable, run `chmod +x Install-Mac.command` in Terminal first.
+3. The helper automatically:
+   - copies the extension to a stable per-user folder (Windows: `%LOCALAPPDATA%\XGateSkipper\extension`; macOS: `~/Library/Application Support/XGateSkipper/extension`);
+   - copies that folder path to the clipboard;
+   - opens the extension management page of your default browser (Chrome / Edge; falls back to an installed Edge / Chrome if the default is not Chromium-based).
+4. You only need three clicks in the browser:
+   - enable **Developer mode** in the top-right corner;
+   - click **Load unpacked**;
+   - paste the path into the folder picker (Windows: `Ctrl+V` in the address bar; macOS: `Cmd+Shift+G`, paste, then select the folder) and confirm.
+5. Refresh the gate page — the **⚡ 绕过验证** button will appear in the bottom-right corner.
+
+> The helper requires no admin rights and does not touch the registry or system policies. It only copies extension files, writes the clipboard, and opens the browser's extensions page. A truly silent install would require Chrome Web Store distribution (high review risk) or enterprise browser policies (which put the browser in a “managed” state) — neither is a good fit for this project.
+
+### Manual installation (alternative)
+
 1. Download or clone this repository.
 2. Open `chrome://extensions` (Edge: `edge://extensions`) and enable **Developer mode** in the top-right corner.
 3. Click **Load unpacked** and select this folder (the level that contains `manifest.json`).

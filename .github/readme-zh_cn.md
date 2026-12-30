@@ -51,6 +51,27 @@
 
 ## 安装（Chrome / Edge 111+）
 
+### 一键安装助手（Windows / macOS）
+
+浏览器出于安全限制**不允许脚本静默安装扩展**，所以没法真正做到“双击后完全装好”。本项目提供安装助手，把能自动化的部分都做掉：
+
+1. 下载本仓库 ZIP 并解压到普通文件夹。
+2. Windows 双击 **`Install-Windows.bat`**；macOS 双击 **`Install-Mac.command`**。
+   - macOS 若提示未验证开发者：右键该文件 → 打开；若提示无权限，先在终端执行 `chmod +x Install-Mac.command`。
+3. 脚本会自动：
+   - 把扩展复制到用户目录下的稳定位置（Windows：`%LOCALAPPDATA%\XGateSkipper\extension`；macOS：`~/Library/Application Support/XGateSkipper/extension`）；
+   - 把该路径复制到剪贴板；
+   - 打开默认浏览器（Chrome / Edge）的扩展管理页（默认不是 Chromium 时自动改用已安装的 Edge / Chrome）。
+4. 你只需在浏览器里再点三下：
+   - 打开右上角「开发者模式」；
+   - 点「加载已解压的扩展程序」；
+   - 在文件夹选择框粘贴路径（Windows：在地址栏按 `Ctrl+V`；macOS：按 `Cmd+Shift+G` 粘贴）并回车，选中该文件夹确认。
+5. 刷新门禁页面，右下角就会出现「⚡ 绕过验证」。
+
+> 安装助手不需要管理员权限，不改注册表/系统策略，只做三件事：复制扩展文件、写剪贴板、打开浏览器扩展页。想 100% 静默安装只能通过 Chrome Web Store 上架或企业策略，前者审核风险高、后者会把浏览器变成受管理状态，不适合这个项目。
+
+### 手动安装（备选）
+
 1. 下载或克隆本仓库。
 2. 打开 `chrome://extensions`（Edge：`edge://extensions`），开启右上角 **开发者模式**。
 3. 点击 **加载已解压的扩展程序**，选择本目录（含 `manifest.json` 的那一层）。
